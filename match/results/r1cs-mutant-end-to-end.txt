@@ -1,0 +1,6 @@
+mutant: row 1326 of the copy's commitment.r1cs dropped; test setup for the mutant file; assignment found by match-mutants.py
+proof produced from the mutant witness
+mutant verifier: [INFO]  snarkJS: OK!
+public signals of the mutant proof: commitment=460757190747... nullifierHash=340927321495...
+honest public signals for the same four inputs: commitment=729287172635... nullifierHash=340927321495...
+inputs equal: True | commitment equal: False | nullifierHash equal: True

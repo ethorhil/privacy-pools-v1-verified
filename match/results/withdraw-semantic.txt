@@ -1,0 +1,18 @@
+reduction file 1: rows in 53018, wires in 53086, linear rows in 35573, wires set to a constant 895, wires merged (x = y) 16791, rows 0 = 0 dropped 3, rows out 35329, wires out 35400, quadratic rows out 17442, linear rows out 17887
+reduction file 2: rows in 36832, wires in 36901, linear rows in 19178, wires set to a constant 354, rows 0 = 0 dropped 2, rows out 36476, wires out 36547, quadratic rows out 17442, linear rows out 19034
+wires matched up to a constant factor (not equal in value): 1
+wires tied by value: 8; paired by structure: 0
+common internal wires proposed by value: 35055; only in file 1 (helpers): 264; only in file 2: 1411; ambiguous by value: 8
+FIRST DIFFERENCE: in file 1, 4 helper wire(s) are not determined by the common wires (4 without pivot, 0 depend on another helper)
+FIRST DIFFERENCE: in file 2, 4 helper wire(s) are not determined by the common wires (4 without pivot, 0 depend on another helper)
+searching pairings of the tied wires; the reason the first one fails is shown:
+common internal wires proposed by value: 35063; only in file 1 (helpers): 256; only in file 2: 1403; ambiguous by value: 8
+helper wires: all 256 of file 1 and all 1403 of file 2 are determined by the common wires through linear rows
+linear relations among the common wires: rank 17631 in both, reduced row echelon forms equal (file 1 had 17887 linear rows, file 2 had 19034)
+quadratic rows: 17442 in each file, equal under the matching (exact check)
+wires tied by value (8 in 4 classes) paired by search: pairing 1 of 16 passed all the exact checks below
+common internal wires proposed by value: 35063; only in file 1 (helpers): 256; only in file 2: 1403; ambiguous by value: 8
+helper wires: all 256 of file 1 and all 1403 of file 2 are determined by the common wires through linear rows
+linear relations among the common wires: rank 17631 in both, reduced row echelon forms equal (file 1 had 17887 linear rows, file 2 had 19034)
+quadratic rows: 17442 in each file, equal under the matching (exact check)
+RESULT: EQUIVALENT UP TO HELPER WIRES

@@ -1,0 +1,10 @@
+== commitment
+../upstream/privacy-pools-core/packages/circuits/trusted-setup/final-keys/commitment.zkey
+../upstream/privacy-pools-core/packages/circuits/build/commitment/groth16_pkey.zkey
+header (nVars, nPublic, domainSize): (1542, 4, 2048) (1542, 4, 2048) equal: True
+section 4 (coefficients): 63848 bytes sha256 3a261a19af2721bf vs 63848 bytes sha256 3a261a19af2721bf; equal: True
+== withdraw
+../upstream/privacy-pools-core/packages/circuits/trusted-setup/final-keys/withdraw.zkey
+../upstream/privacy-pools-core/packages/circuits/build/withdraw/groth16_pkey.zkey
+header (nVars, nPublic, domainSize): (36901, 8, 65536) (36901, 8, 65536) equal: True
+section 4 (coefficients): 1577096 bytes sha256 ff326e5428b0eec8 vs 1577096 bytes sha256 ff326e5428b0eec8; equal: True

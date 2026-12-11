@@ -1,0 +1,27 @@
+case             generator    deployed-r1cs copy-r1cs    snarkjs   deployed  on-chain 
+                 (wasm)       (solver)     (solver)     verify    verifyProof          
+base             accepted     accepted     accepted     OK        true     
+state_0          accepted     accepted     accepted     OK        true     
+asp_0            accepted     accepted     accepted     OK        true     
+state_32         accepted     accepted     accepted     OK        true     
+asp_32           accepted     accepted     accepted     OK        true     
+state_33         refused      none         none         -         -        
+asp_33           refused      none         none         -         -        
+both_33          refused      none         none         -         -        
+state_64         refused      none         none         -         -        
+asp_64           refused      none         none         -         -        
+state_p-1        accepted     accepted     accepted     OK        true     
+asp_p-1          accepted     accepted     accepted     OK        true     
+both_p-1         accepted     accepted     accepted     OK        true     
+state_p-30       accepted     accepted     accepted     OK        true     
+asp_p-30         accepted     accepted     accepted     OK        true     
+state_p-31       accepted     accepted     accepted     OK        true     
+asp_p-31         accepted     accepted     accepted     OK        true     
+both_p-31        accepted     accepted     accepted     OK        true     
+state_p-32       refused      none         none         -         -        
+asp_p-32         refused      none         none         -         -        
+state_p-33       refused      none         none         -         -        
+asp_p-33         refused      none         none         -         -        
+state_p-1over2   refused      none         none         -         -        
+asp_p-1over2     refused      none         none         -         -        
+bash tools/match-depth-check.sh match/work/wpilot/in0.json  match/work/depth  228.61s user 13.29s system 194% cpu 2:04.20 total

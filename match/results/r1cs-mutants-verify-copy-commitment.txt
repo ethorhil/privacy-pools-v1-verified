@@ -1,0 +1,18 @@
+1. determinism certificate: forward propagation from the 4 inputs determines all 2202 wires: True; all 2197 rows hold: True; equals the honest witness: True
+2. sample of mutants, snarkjs wtns check (mutant file / honest file):
+   drop row 1326  inputs equal honest: yes; outputs changed: [1]; mutant file ACCEPTS, honest file REJECTS  ok
+   drop row 617   inputs equal honest: yes; outputs changed: [1]; mutant file ACCEPTS, honest file REJECTS  ok
+   drop row 1617  inputs equal honest: yes; outputs changed: [1]; mutant file ACCEPTS, honest file REJECTS  ok
+   drop row 197   inputs equal honest: yes; outputs changed: [2]; mutant file ACCEPTS, honest file REJECTS  ok
+   drop row 296   inputs equal honest: yes; outputs changed: [2]; mutant file ACCEPTS, honest file REJECTS  ok
+   drop row 2194  inputs equal honest: yes; outputs changed: [1]; mutant file ACCEPTS, honest file REJECTS  ok
+   drop row 385   inputs equal honest: yes; outputs changed: [2]; mutant file ACCEPTS, honest file REJECTS  ok
+   drop row 1497  inputs equal honest: yes; outputs changed: [1]; mutant file ACCEPTS, honest file REJECTS  ok
+   drop row 237   inputs equal honest: yes; outputs changed: [2]; mutant file ACCEPTS, honest file REJECTS  ok
+   drop row 2078  inputs equal honest: yes; outputs changed: [1]; mutant file ACCEPTS, honest file REJECTS  ok
+   drop row 879   inputs equal honest: yes; outputs changed: [1]; mutant file ACCEPTS, honest file REJECTS  ok
+   drop row 153   inputs equal honest: yes; outputs changed: [2]; mutant file ACCEPTS, honest file REJECTS  ok
+   drop row 352   inputs equal honest: yes; outputs changed: [2]; mutant file ACCEPTS, honest file REJECTS  ok
+   drop row 1776  inputs equal honest: yes; outputs changed: [1]; mutant file ACCEPTS, honest file REJECTS  ok
+   drop row 1712  inputs equal honest: yes; outputs changed: [1]; mutant file ACCEPTS, honest file REJECTS  ok
+   15 of 15 sample mutants confirmed

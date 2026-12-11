@@ -1,0 +1,18 @@
+== zkey verify final-keys/commitment.zkey vs build/commitment/commitment.r1cs (ptau ppot_0080_16)
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: contribution #3 wei3erHase-84595958:
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: contribution #2 NicoSerranoP-38594836:
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: contribution #1 innomaps-devops-140660679:
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: ZKey Ok!
+== zkey verify final-keys/withdraw.zkey vs build/withdraw/withdraw.r1cs (ptau ppot_0080_16)
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: contribution #3 wei3erHase-84595958:
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: contribution #2 NicoSerranoP-38594836:
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: contribution #1 innomaps-devops-140660679:
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: ZKey Ok!

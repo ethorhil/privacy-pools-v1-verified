@@ -1,0 +1,21 @@
+vkey upstream/privacy-pools-core/packages/circuits/trusted-setup/final-keys/commitment.vkey: nPublic 4, IC points 5 (= nPublic + 1: true)
+  IC0 (constant): non-zero
+  IC1 (public signal #0 commitment): non-zero
+  IC2 (public signal #1 nullifierHash): non-zero
+  IC3 (public signal #2 value): non-zero
+  IC4 (public signal #3 label): non-zero
+control: 3*IC1 equals IC1+IC1+IC1 under this arithmetic: true
+small relations tested: 1824, found: 0; zero points: 0
+
+vkey upstream/privacy-pools-core/packages/circuits/trusted-setup/final-keys/withdraw.vkey: nPublic 8, IC points 9 (= nPublic + 1: true)
+  IC0 (constant): non-zero
+  IC1 (public signal #0 newCommitmentHash): non-zero
+  IC2 (public signal #1 existingNullifierHash): non-zero
+  IC3 (public signal #2 withdrawnValue): non-zero
+  IC4 (public signal #3 stateRoot): non-zero
+  IC5 (public signal #4 stateTreeDepth): non-zero
+  IC6 (public signal #5 ASPRoot): non-zero
+  IC7 (public signal #6 ASPTreeDepth): non-zero
+  IC8 (public signal #7 context): non-zero
+control: 3*IC1 equals IC1+IC1+IC1 under this arithmetic: true
+small relations tested: 8256, found: 0; zero points: 0

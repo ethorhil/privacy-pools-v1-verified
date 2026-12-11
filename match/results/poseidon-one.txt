@@ -1,0 +1,4 @@
+wrote 60 inputs and the SDK's poseidon([x]) to match/work/row12
+(a) Lean level:       60 of       60 evaluated; lines equal to the SDK's:       60; lines that differ:        0
+(b) copy's commitment.wasm, nullifierHash output (wire 2) vs SDK poseidon([nullifier]): equal 60, different 0
+control: the comparison can fail: sdk.txt with the first hash altered gives        2 differing lines against the Lean output (expected 2)

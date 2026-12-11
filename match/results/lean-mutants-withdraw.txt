@@ -1,0 +1,53 @@
+honest export (from match/Mutants/Withdraw.lean 'honest') identical to the export of the copy: r1cs yes
+
+== honest: wires/constraints 53086 53018 
+   seed 1: mutant file ACCEPTS the assignment; statement clauses violated: -; copy's file, solver: every row holds: yes
+   seed 2: mutant file ACCEPTS the assignment; statement clauses violated: -; copy's file, solver: every row holds: yes
+
+== w1: wires/constraints 53086 53017 
+   seed 1: mutant file ACCEPTS the assignment; statement clauses violated: W5; copy's file, solver: every row holds: NO (first violated row 50814)
+   seed 2: mutant file ACCEPTS the assignment; statement clauses violated: W5; copy's file, solver: every row holds: NO (first violated row 50814)
+
+== w2: wires/constraints 52830 52761 
+   seed 1: mutant file ACCEPTS the assignment; statement clauses violated: W4; copy's file, solver: every row holds: NO (first violated row 50554)
+   seed 2: mutant file ACCEPTS the assignment; statement clauses violated: W4; copy's file, solver: every row holds: NO (first violated row 50554)
+
+== w3: wires/constraints 52830 52761 
+   seed 1: mutant file ACCEPTS the assignment; statement clauses violated: W4; copy's file, solver: every row holds: NO (first violated row 50811)
+   seed 2: mutant file ACCEPTS the assignment; statement clauses violated: W4; copy's file, solver: every row holds: NO (first violated row 50811)
+
+== w4: wires/constraints 53056 52984 
+   seed 1: mutant file ACCEPTS the assignment; statement clauses violated: -; copy's file, solver: every row holds: NO (first violated row 2207)
+   seed 2: mutant file ACCEPTS the assignment; statement clauses violated: -; copy's file, solver: every row holds: NO (first violated row 2207)
+
+== w5: wires/constraints 53086 53017 
+   seed 1: mutant file ACCEPTS the assignment; statement clauses violated: W1; copy's file, solver: every row holds: NO (first violated row 26240)
+   seed 2: mutant file ACCEPTS the assignment; statement clauses violated: W1; copy's file, solver: every row holds: NO (first violated row 26240)
+
+== w6: wires/constraints 53086 53017 
+   seed 1: mutant file ACCEPTS the assignment; statement clauses violated: W2; copy's file, solver: every row holds: NO (first violated row 50291)
+   seed 2: mutant file ACCEPTS the assignment; statement clauses violated: W2; copy's file, solver: every row holds: NO (first violated row 50291)
+
+== w7: wires/constraints 53086 53018 
+   seed 1: mutant file ACCEPTS the assignment; statement clauses violated: W2; copy's file, solver: every row holds: NO (first violated row 50291)
+   seed 2: mutant file ACCEPTS the assignment; statement clauses violated: W2; copy's file, solver: every row holds: NO (first violated row 50291)
+
+== w8: wires/constraints 53086 53018 
+   seed 1: mutant file ACCEPTS the assignment; statement clauses violated: W4; copy's file, solver: every row holds: yes
+   seed 2: mutant file ACCEPTS the assignment; statement clauses violated: W4; copy's file, solver: every row holds: yes
+
+== w9: wires/constraints 53086 53018 
+   seed 1: mutant file ACCEPTS the assignment; statement clauses violated: W4; copy's file, solver: every row holds: yes
+   seed 2: mutant file ACCEPTS the assignment; statement clauses violated: W4; copy's file, solver: every row holds: yes
+
+== w10: wires/constraints 53086 53018 
+   seed 1: mutant file ACCEPTS the assignment; statement clauses violated: W3; copy's file, solver: every row holds: yes
+   seed 2: mutant file ACCEPTS the assignment; statement clauses violated: W3; copy's file, solver: every row holds: yes
+
+== w11: wires/constraints 53086 53018 
+   seed 1: mutant file ACCEPTS the assignment; statement clauses violated: W4; copy's file, solver: every row holds: yes
+   seed 2: mutant file ACCEPTS the assignment; statement clauses violated: W4; copy's file, solver: every row holds: yes
+
+== w12: wires/constraints 53086 53018 
+   seed 1: mutant file ACCEPTS the assignment; statement clauses violated: W1 W2; copy's file, solver: every row holds: NO (first violated row 26240)
+   seed 2: mutant file ACCEPTS the assignment; statement clauses violated: W1 W2; copy's file, solver: every row holds: NO (first violated row 26240)

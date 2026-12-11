@@ -1,0 +1,3 @@
+proof produced with final-keys/withdraw.zkey from the deployed-layout vector built from the COPY's witness
+verify with final-keys/withdraw.vkey: [INFO]  snarkJS: OK!
+copy's own 53086-entry witness against the deployed key (expected to fail, wrong size): [ERROR] snarkJS: Error: Invalid witness length. Circuit: 36901, witness: 53086

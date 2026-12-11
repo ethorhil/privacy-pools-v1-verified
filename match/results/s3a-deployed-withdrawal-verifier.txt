@@ -1,0 +1,26 @@
+rpc https://rpc.mevblocker.io block 26465270 verifier 0x022891f938ae7fdc8ab9ead0fbf50aba8c897d6d
+pool.WITHDRAWAL_VERIFIER() = 0x022891f938ae7fdc8ab9ead0fbf50aba8c897d6d (equal to the address used: true )
+
+(i) IC points of the key in the deployed code ( 9 points; nPublic 8 )
+  IC0 (constant): x,y found in the deployed code: true; point at infinity: false; on curve: true
+  IC1 (public signal #0): x,y found in the deployed code: true; point at infinity: false; on curve: true
+  IC2 (public signal #1): x,y found in the deployed code: true; point at infinity: false; on curve: true
+  IC3 (public signal #2): x,y found in the deployed code: true; point at infinity: false; on curve: true
+  IC4 (public signal #3): x,y found in the deployed code: true; point at infinity: false; on curve: true
+  IC5 (public signal #4): x,y found in the deployed code: true; point at infinity: false; on curve: true
+  IC6 (public signal #5): x,y found in the deployed code: true; point at infinity: false; on curve: true
+  IC7 (public signal #6): x,y found in the deployed code: true; point at infinity: false; on curve: true
+  IC8 (public signal #7): x,y found in the deployed code: true; point at infinity: false; on curve: true
+(i) RESULT: PASS
+
+(ii) verifyProof on the deployed verifier
+  honest signals: true
+  pubSignals[0] (newCommitmentHash) + 1, proof unchanged: false
+  pubSignals[1] (existingNullifierHash) + 1, proof unchanged: false
+  pubSignals[2] (withdrawnValue) + 1, proof unchanged: false
+  pubSignals[3] (stateRoot) + 1, proof unchanged: false
+  pubSignals[4] (stateTreeDepth) + 1, proof unchanged: false
+  pubSignals[5] (ASPRoot) + 1, proof unchanged: false
+  pubSignals[6] (ASPTreeDepth) + 1, proof unchanged: false
+  pubSignals[7] (context) + 1, proof unchanged: false
+(ii) RESULT: PASS

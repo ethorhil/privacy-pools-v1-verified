@@ -1,0 +1,10 @@
+rpc https://ethereum-rpc.publicnode.com block 26464211
+pool 0xf241d57c6debae225c0f2e6ea1529373c9a9c9fb code bytes 7378
+
+== withdraw: verifier address from pool getter 0x8735eb2b: 0x022891f938ae7fdc8ab9ead0fbf50aba8c897d6d; deployments.md says 0x022891f938ae7fdc8ab9ead0fbf50aba8c897d6d; equal: true
+deployed code bytes 1947 keccak256 0x54515096fff858166d381897047ecf92c8b6a595c01416cafa7b9b608670ab67
+vkey constants (32: alpha, beta, gamma, delta, 9 IC points) found as PUSHn immediates in deployed code: 32/32 
+
+== commitment: verifier address from pool getter 0xda662925: 0xa45aca8604a73d80c551faad6355a5c3a5565ec6; deployments.md says 0xa45aca8604a73d80c551faad6355a5c3a5565ec6; equal: true
+deployed code bytes 1582 keccak256 0x1045f87f241bb626b24e0156a478cc0a1d018ad7850c728fd93f10c4b03b27cd
+vkey constants (24: alpha, beta, gamma, delta, 5 IC points) found as PUSHn immediates in deployed code: 24/24 

@@ -1,0 +1,66 @@
+copy files: fd969372d1cd8934... commitment.r1cs, 97a01699676684c1... commitment.wasm
+deployed:   3c93dfa4c519cf93... commitment.r1cs
+
+######## 1. strict comparison, then comparison after the O1-style reduction of both files
+file 1 (copy):     match/work/copy-commitment/commitment.r1cs
+file 2 (deployed): upstream/privacy-pools-core/packages/circuits/build/commitment/commitment.r1cs
+
+== Step 1: strict comparison of the files as they are
+FIRST DIFFERENCE: headers differ
+  nWires: file 1 = 2202, file 2 = 1542
+  nPubIn: file 1 = 4, file 2 = 2
+  nPrvIn: file 1 = 0, file 2 = 2
+  nConstraints: file 1 = 2197, file 2 = 1537
+step 1: DIFFERENT
+
+== Step 2: the same reduction applied to both, then strict comparison
+reduction of file 1 (copy): rows in 2197, wires in 2202, linear rows in 1483, wires set to a constant 21, wires merged (x = y) 714, rows out 1462, wires out 1467, quadratic rows out 714, linear rows out 748
+reduction of file 2 (deployed): rows in 1537, wires in 1542, linear rows in 814, wires set to a constant 15, rows out 1522, wires out 1527, quadratic rows out 714, linear rows out 808
+inputs: file 1 has 4 public + 0 private, file 2 has 2 public + 2 private (split not compared)
+FIRST DIFFERENCE: headers differ
+  nWires: file 1 = 1467, file 2 = 1527
+  nConstraints: file 1 = 1462, file 2 = 1522
+
+-- sizes differ; diagnostic comparison that ignores the sizes, to show where:
+headers equal: {'prime': 21888242871839275222246405745257275088548364400416034343698204186575808495617, 'nPubOut': 2, 'nPubIn': 4, 'nPrvIn': 0}
+FIRST DIFFERENCE (found at refinement round 0: the neighbourhoods of radius 0 around these constraints differ):
+  63 class(es) of file 1 and 84 of file 2 have no equal-sized counterpart in the other file
+  file 1: class of 1 constraint(s), file 2 has 0 of this class; lowest-numbered member:
+    constraint #4: (0) * (0) = (6111854898320880532604998910749699178247257274540347710753178912068852632796 + 2160876008448107684124265383783690961400733727792933515764119876345785896473*w10 + 1*w11)
+  file 1: class of 1 constraint(s), file 2 has 0 of this class; lowest-numbered member:
+    constraint #5: (0) * (0) = (-10831996941815250709349896126520352395151349077513054617148812627037981056376 + -8348174920934122550483593999453880006756108121341067172388445916328941978568*w10 + 1*w12)
+  file 1: class of 1 constraint(s), file 2 has 0 of this class; lowest-numbered member:
+    constraint #12: (0) * (0) = (8122614496500096948536123854230165388969597979952908508372278074870606639614 + -2910766817845651019878574839501801340070030115151021261302834310722729507541*w15 + 2160876008448107684124265383783690961400733727792933515764119876
+  file 2: class of 1 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+    constraint #773: (0) * (0) = (-8213756851595907076282161124887805623974269954849888814703174589291971114278 + 1*w11 + -1*w14)
+  file 2: class of 1 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+    constraint #774: (0) * (0) = (-10700856158409047630150108954036764855084229282872224809993001752389888794123 + 1*w12 + -1*w15)
+  file 2: class of 1 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+    constraint #775: (0) * (0) = (-4309412763160017434705250214903006191171337994199861518317363388963372067759 + 1*w13 + -1*w16)
+  (round 0: the constraint itself differs in shape, scale-free coefficients or term count)
+step 2: DIFFERENT (after reduction)
+
+######## 2. honest witnesses from both generators for 3 random inputs (each checked by snarkjs against its own r1cs)
+input 0: deployed: [INFO]  snarkJS: WITNESS CHECKING FINISHED SUCCESSFULLY
+         copy:     [INFO]  snarkJS: WITNESS CHECKING FINISHED SUCCESSFULLY
+input 1: deployed: [INFO]  snarkJS: WITNESS CHECKING FINISHED SUCCESSFULLY
+         copy:     [INFO]  snarkJS: WITNESS CHECKING FINISHED SUCCESSFULLY
+input 2: deployed: [INFO]  snarkJS: WITNESS CHECKING FINISHED SUCCESSFULLY
+         copy:     [INFO]  snarkJS: WITNESS CHECKING FINISHED SUCCESSFULLY
+
+######## 3. semantic comparison (equivalence up to helper wires)
+reduction file 1: rows in 2197, wires in 2202, linear rows in 1483, wires set to a constant 21, wires merged (x = y) 714, rows out 1462, wires out 1467, quadratic rows out 714, linear rows out 748
+reduction file 2: rows in 1537, wires in 1542, linear rows in 814, wires set to a constant 15, rows out 1522, wires out 1527, quadratic rows out 714, linear rows out 808
+common internal wires proposed by value: 1460; only in file 1 (helpers): 0; only in file 2: 60; ambiguous by value: 0
+helper wires: all 0 of file 1 and all 60 of file 2 are determined by the common wires through linear rows
+linear relations among the common wires: rank 748 in both, reduced row echelon forms equal (file 1 had 748 linear rows, file 2 had 808)
+quadratic rows: 714 in each file, equal under the matching (exact check)
+RESULT: EQUIVALENT UP TO HELPER WIRES
+
+######## 4. the deployed wire vector built from the COPY's witness, then proof under the deployed final key
+vector built from file 1's witness satisfies file 2's constraints: yes
+entries equal to file 2's own witness for the same inputs: 1542 of 1542
+wrote match/work/pilot/projected0.wtns
+proof produced with final-keys/commitment.zkey
+verify with final-keys/commitment.vkey: [INFO]  snarkJS: OK!
+the copy's own 2202-entry witness against the deployed key (expected to fail, wrong size): [ERROR] snarkJS: Error: Invalid witness length. Circuit: 1542, witness: 2202

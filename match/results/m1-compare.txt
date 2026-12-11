@@ -1,0 +1,21 @@
+committed files: c312dcd58f6ad085204be61923c49f8065e4e9ae packages/circuits/build
+committed commitment.r1cs sha256 3c93dfa4c519cf9336818b7b842e42060fbba15a44b0e1fdb0f254e655dac786
+committed commitment.wasm sha256 254d2130607182fd6fd1aee67971526b13cfe178c88e360da96dce92663828d8
+committed withdraw.r1cs sha256 c6eb70ebc6b9a5f3fc7150ffc3dba50b694a431cd2d9380fa5c013e2bcbdf357
+committed withdraw.wasm sha256 36cda22791def3d520a55c0fc808369cd5849532a75fab65686e666ed3d55c10
+2.2.0-default commitment: r1cs=IDENTICAL sym=IDENTICAL wasm=differs( 2380479B vs  2380442B)
+2.2.0-default withdraw: r1cs=IDENTICAL sym=IDENTICAL wasm=differs( 2608004B vs  2607967B)
+2.2.0-O0 commitment: r1cs=differs(  274376B vs   205744B) sym=differs(  122640B vs   121148B) wasm=differs( 2383546B vs  2380442B)
+2.2.0-O0 withdraw: r1cs=differs( 6598296B vs  4937856B) sym=differs( 3779111B vs  3724976B) wasm=differs( 2680184B vs  2607967B)
+2.2.0-O1 commitment: r1cs=IDENTICAL sym=IDENTICAL wasm=differs( 2380479B vs  2380442B)
+2.2.0-O1 withdraw: r1cs=IDENTICAL sym=IDENTICAL wasm=differs( 2608004B vs  2607967B)
+2.2.0-O2 commitment: r1cs=differs(  338864B vs   205744B) sym=differs(  119783B vs   121148B) wasm=differs( 2377096B vs  2380442B)
+2.2.0-O2 withdraw: r1cs=differs( 8115224B vs  4937856B) sym=differs( 3666812B vs  3724976B) wasm=differs( 2530452B vs  2607967B)
+2.2.1-default commitment: r1cs=IDENTICAL sym=IDENTICAL wasm=differs( 2380325B vs  2380442B)
+2.2.1-default withdraw: r1cs=IDENTICAL sym=IDENTICAL wasm=differs( 2607850B vs  2607967B)
+2.2.1-O0 commitment: r1cs=differs(  274376B vs   205744B) sym=differs(  122640B vs   121148B) wasm=differs( 2383392B vs  2380442B)
+2.2.1-O0 withdraw: r1cs=differs( 6598296B vs  4937856B) sym=differs( 3779111B vs  3724976B) wasm=differs( 2680030B vs  2607967B)
+2.2.1-O1 commitment: r1cs=IDENTICAL sym=IDENTICAL wasm=differs( 2380325B vs  2380442B)
+2.2.1-O1 withdraw: r1cs=IDENTICAL sym=IDENTICAL wasm=differs( 2607850B vs  2607967B)
+2.2.1-O2 commitment: r1cs=differs(  338864B vs   205744B) sym=differs(  119783B vs   121148B) wasm=differs( 2376942B vs  2380442B)
+2.2.1-O2 withdraw: r1cs=differs( 8115224B vs  4937856B) sym=differs( 3666812B vs  3724976B) wasm=differs( 2530298B vs  2607967B)

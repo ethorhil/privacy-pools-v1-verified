@@ -1,0 +1,28 @@
+commitment: vkey exported from final-keys/commitment.zkey == final-keys/commitment.vkey (parsed JSON): True
+commitment: regenerated CommitmentVerifier.sol differs; diff lines:
+1a2
+> // forgefmt: disable-start
+23c24
+< contract Groth16Verifier {
+---
+> contract CommitmentVerifier {
+68c69
+<     function verifyProof(uint[2] calldata _pA, uint[2][2] calldata _pB, uint[2] calldata _pC, uint[4] calldata _pubSignals) public view returns (bool) {
+---
+>     function verifyProof(uint256[2] calldata _pA, uint256[2][2] calldata _pB, uint256[2] calldata _pC, uint256[4] calldata _pubSignals) public view returns (bool) {
+189a191
+> // forgefmt: disable-end
+withdraw: vkey exported from final-keys/withdraw.zkey == final-keys/withdraw.vkey (parsed JSON): True
+withdraw: regenerated WithdrawalVerifier.sol differs; diff lines:
+1a2
+> // forgefmt: disable-start
+23c24
+< contract Groth16Verifier {
+---
+> contract WithdrawalVerifier {
+80c81
+<     function verifyProof(uint[2] calldata _pA, uint[2][2] calldata _pB, uint[2] calldata _pC, uint[8] calldata _pubSignals) public view returns (bool) {
+---
+>     function verifyProof(uint256[2] calldata _pA, uint256[2][2] calldata _pB, uint256[2] calldata _pC, uint256[8] calldata _pubSignals) public view returns (bool) {
+217a219
+> // forgefmt: disable-end

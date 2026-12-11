@@ -1,0 +1,17 @@
+identical                                                              expected equivalent got equivalent ok
+wires renumbered, rows shuffled, sides rescaled                        expected equivalent got equivalent ok
+one linear row replaced by its sum with another linear row             expected equivalent got equivalent ok
+added helper wire h = x + 5 with its defining row                      expected equivalent got equivalent ok
+quadratic row split into product wire plus linear row                  expected equivalent got equivalent ok
+MUTANT: extra wire h with h*h = h only (undetermined)                  expected different  got different  ok
+     | FIRST DIFFERENCE: in file 2, 1 helper wire(s) are not determined by the common wires (1 without pivot, 0 depend on another helper)
+MUTANT: one linear row dropped                                         expected different  got different  ok
+     | FIRST DIFFERENCE: linear relations among the common wires differ: 33 reduced row(s) of file 1 not in file 2, 32 of file 2 not in file 1 (ranks 808 vs 807)
+MUTANT: one quadratic row dropped                                      expected different  got different  ok
+     | FIRST DIFFERENCE: in file 2, 1 helper wire(s) are not determined by the common wires (1 without pivot, 0 depend on another helper)
+MUTANT: coefficient changed (witness no longer satisfies)              expected error      got error      ok
+     | ERROR: witness 0 does not satisfy file 2 (row 730); nothing to compare
+MUTANT: wire pinned to a constant (stronger system; one witness)       expected different  got different  ok
+     | FIRST DIFFERENCE: linear relations among the common wires differ: 6 reduced row(s) of file 1 not in file 2, 7 of file 2 not in file 1 (ranks 806 vs 807)
+
+SEMANTIC SELFTEST OK (0 wrong)

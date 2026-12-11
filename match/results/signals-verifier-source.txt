@@ -1,0 +1,6 @@
+WithdrawalVerifier.sol : pubSignals length 8
+  vk_x accumulation pairs (IC index - 1, pubSignals index): [(0, 0), (1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6), (7, 7)] -> IC_{i+1} with pubSignals[i] for all i: True
+  checkField (value < field modulus) on pubSignals indices: [0, 1, 2, 3, 4, 5, 6, 7] -> all signals checked: True
+CommitmentVerifier.sol : pubSignals length 4
+  vk_x accumulation pairs (IC index - 1, pubSignals index): [(0, 0), (1, 1), (2, 2), (3, 3)] -> IC_{i+1} with pubSignals[i] for all i: True
+  checkField (value < field modulus) on pubSignals indices: [0, 1, 2, 3] -> all signals checked: True

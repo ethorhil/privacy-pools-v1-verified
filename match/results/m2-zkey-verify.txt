@@ -1,0 +1,30 @@
+== commitment: zkey verify (final-keys/commitment.zkey) against build/commitment/commitment.r1cs
+(rebuilt r1cs identical to committed)
+[INFO]  snarkJS: Reading r1cs
+[INFO]  snarkJS: Reading tauG1
+[INFO]  snarkJS: Reading tauG2
+[INFO]  snarkJS: Reading alphatauG1
+[INFO]  snarkJS: Reading betatauG1
+[INFO]  snarkJS: Circuit hash: 
+		96e193fd ff74a5c4 1ea0cc9d beb23ecf
+		3bf8033e ae80fa64 b2459443 9e429306
+		671b9886 75c0bf5b 8af9a429 be89a5c9
+		85a5c4c4 11437f27 53a5d8d4 a629b93e
+[ERROR] snarkJS: INVALID:  Invalid alpha1
+$SJ zkey verify $U/build/$c/$c.r1cs $P $U/trusted-setup/final-keys/$c.zkey 2>  12.52s user 0.75s system 112% cpu 11.830 total
+sed 's/\x1b\[[0-9;]*m//g'  0.00s user 0.00s system 0% cpu 11.829 total
+== withdraw: zkey verify (final-keys/withdraw.zkey) against build/withdraw/withdraw.r1cs
+(rebuilt r1cs identical to committed)
+[INFO]  snarkJS: Reading r1cs
+[INFO]  snarkJS: Reading tauG1
+[INFO]  snarkJS: Reading tauG2
+[INFO]  snarkJS: Reading alphatauG1
+[INFO]  snarkJS: Reading betatauG1
+[INFO]  snarkJS: Circuit hash: 
+		65e62ea2 73879bd3 41d223ba e7c01d97
+		9f1a0a5c cd8fdea3 252c84a2 b2fb9a09
+		5096fda3 ff042bac 7690a9c4 765e876f
+		fba34b51 b42c85e3 a7668986 b9422508
+[ERROR] snarkJS: INVALID:  Invalid alpha1
+$SJ zkey verify $U/build/$c/$c.r1cs $P $U/trusted-setup/final-keys/$c.zkey 2>  47.56s user 2.16s system 157% cpu 31.544 total
+sed 's/\x1b\[[0-9;]*m//g'  0.00s user 0.00s system 0% cpu 31.543 total

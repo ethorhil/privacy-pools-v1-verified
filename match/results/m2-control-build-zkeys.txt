@@ -1,0 +1,26 @@
+== CONTROL commitment: zkey verify (build/commitment/groth16_pkey.zkey, the circomkit-setup key) against build/commitment/commitment.r1cs
+		96e193fd ff74a5c4 1ea0cc9d beb23ecf
+		3bf8033e ae80fa64 b2459443 9e429306
+		671b9886 75c0bf5b 8af9a429 be89a5c9
+		85a5c4c4 11437f27 53a5d8d4 a629b93e
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: contribution #1 commitment_1:
+		96bb83b7 f0688cb8 da5eb5b8 581e59ad
+		77b11532 5a88df21 7bbe3f00 960ee2a1
+		62a118f3 b731dd9b aff493bb 427fb1d0
+		34278056 0269d7eb 1638f2c9 9706c83e
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: ZKey Ok!
+== CONTROL withdraw: zkey verify (build/withdraw/groth16_pkey.zkey, the circomkit-setup key) against build/withdraw/withdraw.r1cs
+		65e62ea2 73879bd3 41d223ba e7c01d97
+		9f1a0a5c cd8fdea3 252c84a2 b2fb9a09
+		5096fda3 ff042bac 7690a9c4 765e876f
+		fba34b51 b42c85e3 a7668986 b9422508
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: contribution #1 withdraw_1:
+		40d1d801 3abeca31 d7c4d173 632ac775
+		6172ab72 a33e61f9 2aedb1ec eac3bc64
+		b11c3b27 eef9a94a 15c36faf 816968f4
+		5aba6782 e92e6848 16239817 d4078cbb
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: ZKey Ok!

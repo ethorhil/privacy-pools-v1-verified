@@ -1,0 +1,42 @@
+Privacy Pools v1 circuits: a formally verified copy
+Copyright 2026 the authors of this repository
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository contains material from, or derived from, the following works.
+
+1. privacy-pools-core, tag v1.3.0 (c312dcd58f6ad085204be61923c49f8065e4e9ae)
+   https://github.com/0xbow-io/privacy-pools-core
+   Copyright 2025 0XBOW LTD. Apache License, Version 2.0.
+
+   - PP/Circuit/Commitment.lean, PP/Circuit/MerkleTree.lean, PP/Circuit/Withdraw.lean:
+     the Circom templates of packages/circuits/circuits/ are quoted in comments and
+     transcribed into Lean (CLean). This is a changed form of the original: another
+     language, with specifications and proofs added.
+   - match/Mutants/*.lean and PP/Mutants/MerkleNoDepth.lean: the same transcription
+     with deliberately seeded changes.
+   - docs/mirror-map.md: Circom lines quoted next to their Lean counterparts.
+   - statement/: Lean models and descriptions written from the release's contracts, SDK
+     and documents, with short quotations and file and line references; test vectors
+     taken from packages/contracts/test/upgrades/leaves_and_roots.csv and from the
+     SDK's unit tests.
+   - tools/match-*: scripts that follow the release's build recipe and test inputs.
+
+2. @zk-kit/lean-imt.sol 2.0.0
+   https://github.com/privacy-scaling-explorations/zk-kit.solidity
+   Copyright (c) 2024 Ethereum Foundation. MIT License.
+
+   - statement/ref/InternalLeanIMT-2.0.0.sol: an unchanged copy of InternalLeanIMT.sol
+     from the published package. Licence text: statement/ref/LICENSE-zk-kit.
+
+Not included in this repository; fetched when building or when reproducing the
+comparison, each under its own licence:
+
+- Mathlib (Apache License 2.0) and its dependencies.
+- CLean, https://github.com/Verified-zkEVM/clean (MIT License; its Clean/Circomlib
+  folder follows circomlib's licence, as that folder's README states).
+- The deployed constraint files, proving and verifying keys and the powers-of-tau
+  files. The scripts read them from a clone of privacy-pools-core and from the URLs
+  named in match/REPORT.md.
+- snarkjs, circomlib, circomkit, maci-circuits, maci-crypto, viem and Circom, used by
+  the comparison scripts.

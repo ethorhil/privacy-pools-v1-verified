@@ -1,0 +1,20 @@
+identical                                                              expected equivalent got equivalent ok
+wires renumbered, rows shuffled, sides rescaled                        expected equivalent got equivalent ok
+one linear row replaced by its sum with another linear row             expected equivalent got equivalent ok
+added helper wire h = x + 5 with its defining row                      expected equivalent got equivalent ok
+quadratic row split into product wire plus linear row                  expected equivalent got equivalent ok
+MUTANT: extra wire h with h*h = h only (undetermined)                  expected different  got different  ok
+     | FIRST DIFFERENCE: in file 1, 4 helper wire(s) are not determined by the common wires (4 without pivot, 0 depend on another helper)
+MUTANT: one linear row dropped                                         expected different  got different  ok
+     | FIRST DIFFERENCE: in file 1, 4 helper wire(s) are not determined by the common wires (4 without pivot, 0 depend on another helper)
+MUTANT: one quadratic row dropped                                      expected different  got different  ok
+     | FIRST DIFFERENCE: in file 1, 5 helper wire(s) are not determined by the common wires (5 without pivot, 0 depend on another helper)
+MUTANT: coefficient changed (witness no longer satisfies)              expected error      got error      ok
+     | ERROR: witness 0 does not satisfy file 2 (row 17662); nothing to compare
+
+######## second run (after a fix): only the last case, which the first run did not finish
+The first run above ended after 9 of 10 cases without a traceback (process gone): for the last case (one witness only, so hundreds of wires tie by value) the pairing search built the list of all permutations of a tied class before testing whether the search was feasible, which has no memory bound. Fixed in tools/match-r1cs-semantic.py (count first, search only if at most 4096 pairings). Command: SELFTEST_ONLY=pinned python3 -I tools/match-r1cs-semantic-selftest.py <deployed withdraw.r1cs> 5 <60 deployed witnesses>
+MUTANT: wire pinned to a constant (stronger system; one witness)       expected different  got different  ok
+     | FIRST DIFFERENCE: in file 1, 563 helper wire(s) are not determined by the common wires (534 without pivot, 29 depend on another helper)
+
+SEMANTIC SELFTEST OK (0 wrong)

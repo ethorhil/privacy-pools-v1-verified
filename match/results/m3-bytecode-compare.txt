@@ -1,0 +1,13 @@
+solc 0.8.28+commit.7893614a.Emscripten.clang
+withdraw WithdrawalVerifier viaIR=false evm=paris: 1970 bytes vs deployed 1947; differs
+withdraw WithdrawalVerifier viaIR=false evm=shanghai: 1947 bytes vs deployed 1947; IDENTICAL
+withdraw WithdrawalVerifier viaIR=false evm=cancun: 1947 bytes vs deployed 1947; IDENTICAL
+withdraw WithdrawalVerifier viaIR=true evm=paris: 2213 bytes vs deployed 1947; differs
+withdraw WithdrawalVerifier viaIR=true evm=shanghai: 2205 bytes vs deployed 1947; differs
+withdraw WithdrawalVerifier viaIR=true evm=cancun: 2205 bytes vs deployed 1947; differs
+commitment CommitmentVerifier viaIR=false evm=paris: 1604 bytes vs deployed 1582; differs
+commitment CommitmentVerifier viaIR=false evm=shanghai: 1582 bytes vs deployed 1582; IDENTICAL
+commitment CommitmentVerifier viaIR=false evm=cancun: 1582 bytes vs deployed 1582; IDENTICAL
+commitment CommitmentVerifier viaIR=true evm=paris: 1608 bytes vs deployed 1582; differs
+commitment CommitmentVerifier viaIR=true evm=shanghai: 1600 bytes vs deployed 1582; differs
+commitment CommitmentVerifier viaIR=true evm=cancun: 1600 bytes vs deployed 1582; differs

@@ -1,0 +1,39 @@
+statement: statement/PPStatement/Commitment.lean: C1 commitmentHash = h3(value,label,h2(nullifier,secret)); C2 nullifierHash = h1(nullifier); h1,h2,h3 = Poseidon on 1,2,3 inputs
+honest export (from match/Mutants/Commitment.lean 'honest') identical to the export of the copy: r1cs yes, wasm yes
+
+== honest: wires/constraints 2202 2197 
+   input 0: mutant file ACCEPTS; honest copy file accepts the same assignment; inputs as given: 1; violates: C1=- C2=-; outputs commitment=729287172635.. nullifierHash=340927321495..
+   input 1: mutant file ACCEPTS; honest copy file accepts the same assignment; inputs as given: 1; violates: C1=- C2=-; outputs commitment=605197208572.. nullifierHash=216382690344..
+   input 2: mutant file ACCEPTS; honest copy file accepts the same assignment; inputs as given: 1; violates: C1=- C2=-; outputs commitment=290527763759.. nullifierHash=112307027869..
+
+== m1: wires/constraints 2202 2197 
+   input 0: mutant file ACCEPTS; honest copy file REJECTS the same assignment; inputs as given: 1; violates: C1=C1 C2=-; outputs commitment=127634970867.. nullifierHash=340927321495..
+   input 1: mutant file ACCEPTS; honest copy file REJECTS the same assignment; inputs as given: 1; violates: C1=C1 C2=-; outputs commitment=517689104673.. nullifierHash=216382690344..
+   input 2: mutant file ACCEPTS; honest copy file REJECTS the same assignment; inputs as given: 1; violates: C1=C1 C2=-; outputs commitment=662621159097.. nullifierHash=112307027869..
+
+== m2: wires/constraints 2202 2197 
+   input 0: mutant file ACCEPTS; honest copy file REJECTS the same assignment; inputs as given: 1; violates: C1=C1 C2=-; outputs commitment=168226043143.. nullifierHash=340927321495..
+   input 1: mutant file ACCEPTS; honest copy file REJECTS the same assignment; inputs as given: 1; violates: C1=C1 C2=-; outputs commitment=101819873095.. nullifierHash=216382690344..
+   input 2: mutant file ACCEPTS; honest copy file REJECTS the same assignment; inputs as given: 1; violates: C1=C1 C2=-; outputs commitment=726426892068.. nullifierHash=112307027869..
+
+== m3: wires/constraints 2100 2095 
+   input 0: mutant file ACCEPTS; honest copy file REJECTS the same assignment; inputs as given: 1; violates: C1=C1 C2=-; outputs commitment=195119632427.. nullifierHash=340927321495..
+   input 1: mutant file ACCEPTS; honest copy file REJECTS the same assignment; inputs as given: 1; violates: C1=C1 C2=-; outputs commitment=404428009413.. nullifierHash=216382690344..
+   input 2: mutant file ACCEPTS; honest copy file REJECTS the same assignment; inputs as given: 1; violates: C1=C1 C2=-; outputs commitment=152474201789.. nullifierHash=112307027869..
+
+== m4: wires/constraints 2202 2197 
+   input 0: mutant file ACCEPTS; honest copy file REJECTS the same assignment; inputs as given: 1; violates: C1=- C2=C2; outputs commitment=729287172635.. nullifierHash=142835981352..
+   input 1: mutant file ACCEPTS; honest copy file REJECTS the same assignment; inputs as given: 1; violates: C1=- C2=C2; outputs commitment=605197208572.. nullifierHash=144905810261..
+   input 2: mutant file ACCEPTS; honest copy file REJECTS the same assignment; inputs as given: 1; violates: C1=- C2=C2; outputs commitment=290527763759.. nullifierHash=181053101385..
+
+== m5: wires/constraints 2202 2197 
+   input 0: mutant file ACCEPTS; honest copy file REJECTS the same assignment; inputs as given: 1; violates: C1=C1 C2=-; outputs commitment=725440432719.. nullifierHash=340927321495..
+   input 1: mutant file ACCEPTS; honest copy file REJECTS the same assignment; inputs as given: 1; violates: C1=C1 C2=-; outputs commitment=518357992382.. nullifierHash=216382690344..
+   input 2: mutant file ACCEPTS; honest copy file REJECTS the same assignment; inputs as given: 1; violates: C1=C1 C2=-; outputs commitment=145239204892.. nullifierHash=112307027869..
+
+== m6: wires/constraints 2304 2299 
+   input 0: mutant file ACCEPTS; honest copy file REJECTS the same assignment; inputs as given: 1; violates: C1=C1 C2=-; outputs commitment=204422988686.. nullifierHash=340927321495..
+   input 1: mutant file ACCEPTS; honest copy file REJECTS the same assignment; inputs as given: 1; violates: C1=C1 C2=-; outputs commitment=146666901572.. nullifierHash=216382690344..
+   input 2: mutant file ACCEPTS; honest copy file REJECTS the same assignment; inputs as given: 1; violates: C1=C1 C2=-; outputs commitment=103401186682.. nullifierHash=112307027869..
+
+requirements for the three inputs (statement side): input 0 commitmentHash=729287172635.. nullifierHash=340927321495..; input 1 commitmentHash=605197208572.. nullifierHash=216382690344..; input 2 commitmentHash=290527763759.. nullifierHash=112307027869..; 

@@ -1,0 +1,16 @@
+CONTROL: commitment.vkey with IC2 := 2*IC1 and IC3 := zero point
+vkey match/work/row8/doctored.vkey: nPublic 4, IC points 5 (= nPublic + 1: true)
+  IC0 (constant): non-zero
+  IC1 (public signal #0 commitment): non-zero
+  IC2 (public signal #1 nullifierHash): non-zero
+  IC3 (public signal #2 value): ZERO POINT
+  IC4 (public signal #3 label): non-zero
+  RELATION: 2*IC1 = 1*IC2
+  RELATION: 4*IC1 = 2*IC2
+  RELATION: 6*IC1 = 3*IC2
+  RELATION: 8*IC1 = 4*IC2
+  RELATION: 10*IC1 = 5*IC2
+  RELATION: 12*IC1 = 6*IC2
+control: 3*IC1 equals IC1+IC1+IC1 under this arithmetic: true
+small relations tested: 1824, found: 6; zero points: 1
+exit code 1
